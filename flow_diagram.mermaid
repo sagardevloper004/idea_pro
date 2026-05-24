@@ -1,0 +1,6 @@
+graph TD
+    User([User Browser]) -->|HTTP / SPA| Pages[Next.js App Pages]
+    Pages -->|Form Submissions / React Actions| API[API Routes / Server Actions]
+    API -->|Auth Session| NextAuth[NextAuth.js]
+    API -->|Queries| Prisma[Prisma ORM]
+    Prisma -->|Read/Write| SQLite[(local dev.db File)]
